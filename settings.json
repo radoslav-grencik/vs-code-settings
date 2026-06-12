@@ -141,6 +141,9 @@
   "js/ts.referencesCodeLens.enabled": true,
   "js/ts.referencesCodeLens.showOnAllFunctions": true,
   "js/ts.updateImportsOnFileMove.enabled": "always",
+  "json.schemaDownload.trustedDomains": {
+    "*": true,
+  },
   "material-icon-theme.folders.color": "#43a047",
   "material-icon-theme.hidesExplorerArrows": true,
   "php-cs-fixer.fixOnSave": false,
