@@ -71,6 +71,7 @@
   "[yaml]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
+  "chat.titleBar.openInAgentsWindow.enabled": false,
   "comment-divider.length": 60,
   "editor.bracketPairColorization.enabled": true,
   "editor.codeActionsOnSave": {
@@ -169,4 +170,5 @@
   "workbench.iconTheme": "material-icon-theme",
   "workbench.startupEditor": "none",
   "workbench.tree.indent": 13,
+  "workbench.browser.showInTitleBar": true,
 }
