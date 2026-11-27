@@ -9,8 +9,8 @@ code --install-extension dbcode.dbcode
 code --install-extension denoland.vscode-deno
 code --install-extension edwinhuish.better-comments-next
 code --install-extension esbenp.prettier-vscode
+code --install-extension fedaykindev.openchamber
 code --install-extension formulahendry.auto-rename-tag
-code --install-extension github.copilot-chat
 code --install-extension github.remotehub
 code --install-extension ibm.output-colorizer
 code --install-extension kasik96.latte
